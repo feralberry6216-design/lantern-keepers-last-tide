@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Keeper's Last Tide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-label="The Lantern Keeper's Last Tide, a point and click adventure">
+  <div id="scene-wrap">
+    <canvas id="scene" width="960" height="500"></canvas>
+    <div id="cursor-label" hidden></div>
+    <div id="title-card">
+      <h1>The Lantern Keeper's<br>Last Tide</h1>
+      <p>The mail boat comes home on tonight's tide — if the great lantern burns.</p>
+      <button id="start-btn" type="button">Begin the evening watch</button>
+      <p class="how">Click to walk. Pick a verb, then a thing. Click an object in your satchel, then where to use it. Keys 1–4 choose verbs, H shows hotspots.</p>
+    </div>
+    <div id="ending-card" hidden>
+      <h1>The last tide comes home</h1>
+      <p id="ending-text"></p>
+      <button id="restart-btn" type="button">Keep the watch again</button>
+    </div>
+  </div>
+  <section id="dialogue" aria-live="polite">
+    <span id="speaker">Wren</span>
+    <span id="line">Fog's coming in with the tide. That lantern has to burn tonight.</span>
+  </section>
+  <section id="controls">
+    <nav id="verbs" aria-label="Verbs">
+      <button type="button" data-verb="look" class="verb active">Look</button>
+      <button type="button" data-verb="talk" class="verb">Talk</button>
+      <button type="button" data-verb="take" class="verb">Take</button>
+      <button type="button" data-verb="use" class="verb">Use</button>
+    </nav>
+    <div id="satchel" aria-label="Satchel"></div>
+    <div id="tools">
+      <button id="hint-btn" type="button" title="Show hotspots (H)">✦ Hotspots</button>
+      <button id="sound-btn" type="button" title="Toggle sound">♪ Sound</button>
+    </div>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
